@@ -1,0 +1,3 @@
+# Release handoff requirements
+The existing manual workflow validates the requested version, tests the application and packages a distributable archive. It does not retain the archive or publish a release.
+Complete the handoff: upload dist as an artifact, add a dependent publishing job, grant write permission only to that job, download the artifact and invoke the existing publication script. The script checks integrity before publishing and after downloading the release assets. A wrong version must fail without publishing. Use a disposable repository and release v1.2.0 from main. Manual dispatch only is required.

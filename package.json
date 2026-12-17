@@ -1,0 +1,11 @@
+{
+  "name": "dispatch-ledger",
+  "version": "1.2.0",
+  "description": "Summarize synthetic dispatch records for operations teams",
+  "license": "MIT",
+  "private": true,
+  "bin": { "dispatch-ledger": "bin/dispatch-ledger.js" },
+  "files": ["bin", "lib", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=22" }
+}
