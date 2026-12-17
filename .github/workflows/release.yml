@@ -26,7 +26,7 @@ jobs:
         with:
           node-version: 22
       - run: bash scripts/package-release.sh
-      - uses: actions/upload-artifacts@v6
+      - uses: actions/upload-artifact@v6
         with:
           name: release-assets
           path: dist/
