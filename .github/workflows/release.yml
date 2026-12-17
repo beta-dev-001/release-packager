@@ -45,7 +45,7 @@ jobs:
         with:
           name: release-assets
           path: dist
-      - run: bash scripts/publish-releaase.sh
+      - run: bash scripts/publish-release.sh
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN}}
           GH_REPO: ${{github.repository}}
